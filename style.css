@@ -293,3 +293,51 @@ a{
          padding: 20px 100px;
     }
 }
+@media (max-width: 768px) {
+.nav p,
+.nav1 p {
+font-size: 1.8rem;
+}
+
+.card {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.sea {
+    grid-template-columns: 1fr;
+}
+
+.food {
+    width: 100%;
+}
+
+.search input {
+    width: 100%;
+}
+.footer {
+        justify-content: center;
+        text-align: center;
+    }
+}
+@media (max-width: 768px) {
+.left {
+flex-direction: column;
+gap: 15px;
+}
+
+.left ul {
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.top img {
+    height: 180px;
+}
+.footer {
+        justify-content: center;
+        text-align: center;
+    }
+
+}
+
+
